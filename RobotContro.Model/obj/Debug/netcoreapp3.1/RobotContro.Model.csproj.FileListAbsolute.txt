@@ -1,0 +1,10 @@
+D:\Desktop\新建文件夹 (4)\RobotContro.Model\bin\Debug\netcoreapp3.1\RobotContro.Model.deps.json
+D:\Desktop\新建文件夹 (4)\RobotContro.Model\bin\Debug\netcoreapp3.1\RobotContro.Model.dll
+D:\Desktop\新建文件夹 (4)\RobotContro.Model\bin\Debug\netcoreapp3.1\RobotContro.Model.pdb
+D:\Desktop\新建文件夹 (4)\RobotContro.Model\obj\Debug\netcoreapp3.1\RobotContro.Model.AssemblyInfoInputs.cache
+D:\Desktop\新建文件夹 (4)\RobotContro.Model\obj\Debug\netcoreapp3.1\RobotContro.Model.AssemblyInfo.cs
+D:\Desktop\新建文件夹 (4)\RobotContro.Model\obj\Debug\netcoreapp3.1\RobotContro.Model.csproj.CoreCompileInputs.cache
+D:\Desktop\新建文件夹 (4)\RobotContro.Model\obj\Debug\netcoreapp3.1\RobotContro.Model.dll
+D:\Desktop\新建文件夹 (4)\RobotContro.Model\obj\Debug\netcoreapp3.1\RobotContro.Model.pdb
+D:\Desktop\新建文件夹 (4)\RobotContro.Model\bin\Debug\netcoreapp3.1\RobotContro.Model.xml
+D:\Desktop\新建文件夹 (4)\RobotContro.Model\obj\Debug\netcoreapp3.1\RobotContro.Model.csproj.AssemblyReference.cache

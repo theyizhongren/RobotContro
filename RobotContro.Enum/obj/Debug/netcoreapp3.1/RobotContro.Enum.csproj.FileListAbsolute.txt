@@ -1,0 +1,9 @@
+D:\Desktop\新建文件夹 (4)\RobotContro.Enum\bin\Debug\netcoreapp3.1\RobotContro.Enum.deps.json
+D:\Desktop\新建文件夹 (4)\RobotContro.Enum\bin\Debug\netcoreapp3.1\RobotContro.Enum.dll
+D:\Desktop\新建文件夹 (4)\RobotContro.Enum\bin\Debug\netcoreapp3.1\RobotContro.Enum.pdb
+D:\Desktop\新建文件夹 (4)\RobotContro.Enum\obj\Debug\netcoreapp3.1\RobotContro.Enum.AssemblyInfoInputs.cache
+D:\Desktop\新建文件夹 (4)\RobotContro.Enum\obj\Debug\netcoreapp3.1\RobotContro.Enum.AssemblyInfo.cs
+D:\Desktop\新建文件夹 (4)\RobotContro.Enum\obj\Debug\netcoreapp3.1\RobotContro.Enum.csproj.CoreCompileInputs.cache
+D:\Desktop\新建文件夹 (4)\RobotContro.Enum\obj\Debug\netcoreapp3.1\RobotContro.Enum.dll
+D:\Desktop\新建文件夹 (4)\RobotContro.Enum\obj\Debug\netcoreapp3.1\RobotContro.Enum.pdb
+D:\Desktop\新建文件夹 (4)\RobotContro.Enum\obj\Debug\netcoreapp3.1\RobotContro.Enum.csproj.AssemblyReference.cache

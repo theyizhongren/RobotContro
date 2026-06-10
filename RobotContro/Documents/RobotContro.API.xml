@@ -1,0 +1,324 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>RobotContro.API</name>
+    </assembly>
+    <members>
+        <member name="T:RobotContro.AutoMap.MappingsProfile">
+            <summary>
+            MappingsProfile
+            </summary>
+        </member>
+        <member name="M:RobotContro.AutoMap.MappingsProfile.#ctor">
+            <summary>
+            MappingsProfile
+            </summary>
+        </member>
+        <member name="T:RobotContro.Controllers.BaseController">
+            <summary>
+            基类
+            </summary>
+        </member>
+        <member name="M:RobotContro.Controllers.BaseController.ExecuteGetAsync(System.Func{Microsoft.AspNetCore.Mvc.IActionResult})">
+            <summary>
+            异步执行（兼容旧代码，安全版本）
+            </summary>
+        </member>
+        <member name="T:RobotContro.API.Filter.BasePathFilter">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:RobotContro.API.Filter.BasePathFilter.#ctor(System.String)">
+            <summary>
+            Constructor
+            </summary>
+            <param name="basePath">BasePath to remove from Operations</param>
+        </member>
+        <member name="P:RobotContro.API.Filter.BasePathFilter.BasePath">
+            <summary>
+            Gets the BasePath of the Swagger Doc
+            </summary>
+            <returns>The BasePath of the Swagger Doc</returns>
+        </member>
+        <member name="M:RobotContro.API.Filter.BasePathFilter.Apply(Microsoft.OpenApi.Models.OpenApiDocument,Swashbuckle.AspNetCore.SwaggerGen.DocumentFilterContext)">
+            <summary>
+            Apply the filter
+            </summary>
+            <param name="swaggerDoc">OpenApiDocument</param>
+            <param name="context">FilterContext</param>
+        </member>
+        <member name="T:RobotContro.API.Filter.GeneratePathParamsValidationFilter">
+            <summary>
+            Path Parameter Validation Rules Filter
+            </summary>
+        </member>
+        <member name="M:RobotContro.API.Filter.GeneratePathParamsValidationFilter.Apply(Microsoft.OpenApi.Models.OpenApiOperation,Swashbuckle.AspNetCore.SwaggerGen.OperationFilterContext)">
+            <summary>
+            Constructor
+            </summary>
+            <param name="operation">Operation</param>
+            <param name="context">OperationFilterContext</param>
+        </member>
+        <member name="T:RobotContro.API.Middleware.ErrorHandlingMiddleware">
+            <summary>
+            Error中间件
+            </summary>
+        </member>
+        <member name="M:RobotContro.API.Middleware.ErrorHandlingMiddleware.#ctor(Microsoft.AspNetCore.Http.RequestDelegate,Microsoft.Extensions.Logging.ILogger{RobotContro.API.Middleware.ErrorHandlingMiddleware})">
+            <summary>
+            construtor
+            </summary>
+            <param name="next"></param>
+            <param name="log"></param>
+        </member>
+        <member name="M:RobotContro.API.Middleware.ErrorHandlingMiddleware.Invoke(Microsoft.AspNetCore.Http.HttpContext)">
+            <summary>
+            Invoke
+            </summary>
+            <param name="context"></param>
+            <returns></returns>
+        </member>
+        <member name="M:RobotContro.API.Middleware.ErrorHandlingMiddleware.HandleExceptionAsync(Microsoft.AspNetCore.Http.HttpContext,System.Exception)">
+            <summary>
+            统一处理异常
+            </summary>
+            <param name="context"></param>
+            <param name="exception"></param>
+            <returns></returns>
+        </member>
+        <member name="T:RobotContro.API.Startup.StartupAuthentication">
+            <summary>
+            身份验证
+            </summary>
+        </member>
+        <member name="M:RobotContro.API.Startup.StartupAuthentication.Authentication(Microsoft.Extensions.DependencyInjection.IServiceCollection,Microsoft.Extensions.Configuration.IConfiguration)">
+            <summary>
+            身份验证 Add By James 20190916
+            </summary>
+            <param name="services"></param>
+            <param name="Configuration"></param>
+            <returns></returns>
+        </member>
+        <member name="T:RobotContro.Program">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:RobotContro.Program.Main(System.String[])">
+            <summary>
+            
+            </summary>
+            <param name="args"></param>
+        </member>
+        <member name="M:RobotContro.Program.CreateHostBuilder(System.String[])">
+            <summary>
+            
+            </summary>
+            <param name="args"></param>
+            <returns></returns>
+        </member>
+        <member name="M:RobotContro.Startup.#ctor(Microsoft.Extensions.Configuration.IConfiguration)">
+            <summary>
+            构造函数
+            </summary>
+            <param name="configuration"></param>
+            <param name="env"></param>
+        </member>
+        <member name="P:RobotContro.Startup.Configuration">
+            <summary>
+            全局变量
+            </summary>
+        </member>
+        <member name="T:CDMS.Controllers.AdminUserController">
+            <summary>
+            Add By James 2024-10-11
+            后台用户
+            </summary>
+        </member>
+        <member name="M:CDMS.Controllers.AdminUserController.#ctor(RobotContro.Service.IService.IAdminUserService)">
+            <summary>
+            构造函数
+            </summary>
+        </member>
+        <member name="M:CDMS.Controllers.AdminUserController.SearchName(RobotContro.Model.AUserInputModel)">
+            <summary>
+            Add By James 2024-10-11
+            后台查询
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:CDMS.Controllers.AdminUserController.Add(RobotContro.Model.AUserAddModel)">
+            <summary>
+            Add By James 2024-10-11
+            添加
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:CDMS.Controllers.AdminUserController.SetSecret(RobotContro.Model.SetPwdModel)">
+            <summary>
+            Add By James 2024-10-11
+            重置密码
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:CDMS.Controllers.AdminUserController.Modify(RobotContro.Model.AUserAddModel)">
+            <summary>
+            Add By James 2024-10-11
+            修改
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:CDMS.Controllers.AdminUserController.ImgSave(System.Int32)">
+            <summary>
+            Add By James 2024-10-11
+            图片设置
+            </summary>
+            <param name="saveValue">永久存储传0</param>
+            <returns></returns>
+        </member>
+        <member name="M:CDMS.Controllers.AdminUserController.DiskSave(System.Int32)">
+            <summary>
+            Add By James 2024-10-11
+            存储空间到达上限时
+            </summary>
+            <param name="saveValue">1自动覆盖最早的图片或视频 2停止录制或拍摄</param>
+            <returns></returns>
+        </member>
+        <member name="M:CDMS.Controllers.AdminUserController.ExistName(System.String)">
+            <summary>
+            Add By James 2024-10-11
+            用户名验证重复
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:CDMS.Controllers.AdminUserController.Delete(System.Collections.Generic.List{System.String})">
+            <summary>
+            Add By James 2024-10-11
+            删除
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:CDMS.Controllers.AdminUserController.GetInfo(System.String)">
+            <summary>
+            Add By James 2024-10-11
+            详细信息
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:CDMS.Controllers.AdminUserController.getToken(RobotContro.Model.LoginUserModel)">
+            <summary>
+            Add By James 2024-10-12
+            后台用户登录
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:CDMS.Controllers.AdminUserController.LogOut">
+            <summary>
+            Add By James 2024-10-12
+            登录退出
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:CDMS.Controllers.AdminUserController.GetUserByToken">
+            <summary>
+            Add By TaoJiang 2025-3-26
+            通过token获取用户数据
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:CDMS.Controllers.FrontUserController">
+            <summary>
+            Add By James 2024-10-11
+            前台用户
+            </summary>
+        </member>
+        <member name="M:CDMS.Controllers.FrontUserController.#ctor(RobotContro.Service.IService.IFrontUserService)">
+            <summary>
+            构造函数
+            </summary>
+        </member>
+        <member name="M:CDMS.Controllers.FrontUserController.SearchName(RobotContro.Model.AUserInputModel)">
+            <summary>
+            Add By James 2024-10-11
+            前台用户列表查询
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:CDMS.Controllers.FrontUserController.SetSecret(RobotContro.Model.SetPwdModel)">
+            <summary>
+            Add By James 2024-10-11
+            重置密码
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:CDMS.Controllers.FrontUserController.Add(RobotContro.Model.FUserAddModel)">
+            <summary>
+            Add By James 2024-10-11
+            添加
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:CDMS.Controllers.FrontUserController.Modify(RobotContro.Model.FUserAddModel)">
+            <summary>
+            Add By James 2024-10-11
+            修改
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:CDMS.Controllers.FrontUserController.ModifySecret(RobotContro.Model.ModifyPwdModel)">
+            <summary>
+            Add By James 2024-10-12
+            前台修改密码
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:CDMS.Controllers.FrontUserController.LogOut">
+            <summary>
+            Add By James 2024-10-12
+            登录退出
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:CDMS.Controllers.FrontUserController.GetToken(RobotContro.Model.LoginUserModel)">
+            <summary>
+            Add By James 2024-10-12
+            前台用户登录
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:CDMS.Controllers.FrontUserController.Delete(System.Collections.Generic.List{System.String})">
+            <summary>
+            Add By James 2024-10-11
+            删除
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:CDMS.Controllers.FrontUserController.GetInfo(System.String)">
+            <summary>
+            Add By James 2024-10-11
+            详细信息
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:CDMS.Controllers.FrontUserController.ExistName(System.String)">
+            <summary>
+            Add By James 2024-10-11
+            验证用户名
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:CDMS.API.StartupInjection">
+            <summary>
+            依赖注入
+            </summary>
+        </member>
+        <member name="M:CDMS.API.StartupInjection.InjectDependencies(Microsoft.Extensions.DependencyInjection.IServiceCollection)">
+            <summary>
+            依赖注入
+            </summary>
+            <param name="services"></param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

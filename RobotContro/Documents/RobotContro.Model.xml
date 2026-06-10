@@ -1,0 +1,855 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>RobotContro.Model</name>
+    </assembly>
+    <members>
+        <member name="P:RobotContro.Model.AUserInputModel.PageSize">
+            <summary>
+            行数
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.AUserInputModel.PageIndex">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.AUserInputModel.Name">
+            <summary>
+            用户名
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.AUserSelectResult.Count">
+            <summary>
+            数量
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.AUserSelectResult.dataList">
+            <summary>
+            数据集合
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.AUserSelectModel.Account">
+            <summary>
+            账号/用户名
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.AUserSelectModel.FactoryArea">
+            <summary>
+            厂区
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.AUserSelectModel.CreateTime">
+            <summary>
+            创建时间
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.AUserSelectModel.Id">
+            <summary>
+            id
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.ImgSetModel.Type">
+            <summary>
+            1图片存储时间 2图片存储达到上限
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.ImgSetModel.SaveVale">
+            <summary>
+            保存值
+            </summary>
+        </member>
+        <member name="T:RobotContro.Model.AUserAddModel">
+            <summary>
+            Add By James 2024-10-14
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.AUserAddModel.Account">
+            <summary>
+            账号/用户名
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.AUserAddModel.Secret">
+            <summary>
+            密码
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.AUserAddModel.UserName">
+            <summary>
+            姓名
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.AUserAddModel.PhoneName">
+            <summary>
+            手机号
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.AUserAddModel.Description">
+            <summary>
+            备注
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.SetPwdModel.Id">
+            <summary>
+            id
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.SetPwdModel.Secret">
+            <summary>
+            密码
+            </summary>
+        </member>
+        <member name="T:RobotContro.Model.ModifyPwdModel">
+            <summary>
+            Add By James 2024-10-12
+            前台修改密码
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.ModifyPwdModel.Id">
+            <summary>
+            id
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.ModifyPwdModel.Secret">
+            <summary>
+            密码
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.ModifyPwdModel.NewPwd">
+            <summary>
+            修改密码
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.ModifyPwdModel.NewPwdRepeat">
+            <summary>
+            确认密码
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.AdminUserResult.dataList">
+            <summary>
+            数据集合
+            </summary>
+        </member>
+        <member name="T:RobotContro.Model.LoginUserModel">
+            <summary>
+            Add By James 2024-10-12
+            后台用户登录
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.LoginUserModel.Account">
+            <summary>
+            账号
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.LoginUserModel.Secret">
+            <summary>
+            密码
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.FrontUserResult.dataList">
+            <summary>
+            集合
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.FrontUserModel.Account">
+            <summary>
+            账号/用户名
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.FrontUserModel.Secret">
+            <summary>
+            密码
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.FrontUserModel.UserName">
+            <summary>
+            姓名
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.FrontUserModel.PhoneName">
+            <summary>
+            手机号
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.FrontUserModel.Description">
+            <summary>
+            备注
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.FrontUserModel.FactoryArea">
+            <summary>
+            厂区
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.FrontUserModel.CreateTime">
+            <summary>
+            创建时间
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:RobotContro.Model.FrontUserModel.CreateBy">
+            <summary>
+            创建人
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:RobotContro.Model.FrontUserModel.LastUpdateTime">
+            <summary>
+            最近更新时间
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:RobotContro.Model.FrontUserModel.LastUpdateBy">
+            <summary>
+            最近更新人
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:RobotContro.Model.FrontUserModel.IsDelete">
+            <summary>
+            是否删除
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:RobotContro.Model.FrontUserModel.IsLowPri">
+            <summary>
+            是否是低权限用户（0--全部权限；1--浏览权限）
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:RobotContro.Model.AdminUserModel.Account">
+            <summary>
+            账号/用户名
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.AdminUserModel.Secret">
+            <summary>
+            密码
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.AdminUserModel.UserName">
+            <summary>
+            姓名
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.AdminUserModel.PhoneName">
+            <summary>
+            手机号
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.AdminUserModel.Description">
+            <summary>
+            备注
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.AdminUserModel.CreateTime">
+            <summary>
+            创建时间
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:RobotContro.Model.AdminUserModel.CreateBy">
+            <summary>
+            创建人
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:RobotContro.Model.AdminUserModel.LastUpdateTime">
+            <summary>
+            最近更新时间
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:RobotContro.Model.AdminUserModel.LastUpdateBy">
+            <summary>
+            最近更新人
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:RobotContro.Model.AdminUserModel.IsDelete">
+            <summary>
+            是否删除
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:RobotContro.Model.BackUserResult">
+            <summary>
+            Token关联数据
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.BackUserResult.userId">
+            <summary>
+            用户Id
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.BackUserResult.FactoryId">
+            <summary>
+            厂区Id
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.BackUserResult.RobotId">
+            <summary>
+            机器人Id
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.BackUserResult.RTSPVideoUrl">
+            <summary>
+            机器人RTSP流地址
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.BackUserResult.RTSPHotVideoUrl">
+            <summary>
+            机器人RTSP流地址
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.BackUserResult.RobotCode">
+            <summary>
+            机器人Code
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.BackUserResult.VideoUrl">
+            <summary>
+            视频流地址
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.BackUserResult.HotVideoUrl">
+            <summary>
+            热成像地址
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.BackUserResult.UserName">
+            <summary>
+            用户名称
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.BackUserResult.RoleName">
+            <summary>
+            角色名称（账号类型）
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.BackUserResult.IsLowPri">
+            <summary>
+            是否是低权限用户（0--全部权限；1--浏览权限）
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:RobotContro.Model.BaseException">
+            <summary>
+            异常类基类
+            Add By James 20190916
+            </summary>
+        </member>
+        <member name="T:RobotContro.Model.BaseWebSocketRequest">
+            <summary>
+            WebSocket请求Model
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.BaseWebSocketRequest.Type">
+            <summary>
+            类型
+            </summary>
+        </member>
+        <member name="T:RobotContro.Model.WebSocketRequest`1">
+            <summary>
+            WebSocket请求Model
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.WebSocketRequest`1.Data">
+            <summary>
+            数据
+            </summary>
+        </member>
+        <member name="T:RobotContro.Model.WebSocketResult`1">
+            <summary>
+            WebSocket结果Model
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.WebSocketResult`1.Type">
+            <summary>
+            类型
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.WebSocketResult`1.Data">
+            <summary>
+            数据
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.GasDetectionData.RobotCode">
+            <summary>
+            机器人code
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.GasDetectionData.H2SConcentration">
+            <summary>
+            H2S浓度
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.GasDetectionData.CH4Concentration">
+            <summary>
+            CH4浓度
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.GasDetectionData.SO2Concentration">
+            <summary>
+            SO2浓度
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.GasDetectionData.CO2Concentration">
+            <summary>
+            CO2
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.GasDetectionData.LastUpdateTime">
+            <summary>
+            最近更新时间
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:RobotContro.Model.GasDetectionData.InspectionPointName">
+            <summary>
+            巡检点名称（拼接巡检点坐标等相关信息）
+            </summary>
+        </member>
+        <member name="T:RobotContro.Model.Target">
+            <summary>
+            python返回的结果
+            </summary>
+        </member>
+        <member name="T:RobotContro.Model.VisionInspectionModel">
+            <summary>
+            视觉检测传入参数
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.VisionInspectionModel.alarmType">
+            <summary>
+            报警等级
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.VisionInspectionModel.WorkType">
+            <summary>
+            作业类型
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.VisionInspectionModel.VideoUrl">
+            <summary>
+            视频流地址
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.VisionInspectionModel.HotVideoUrl">
+            <summary>
+            热成像地址
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.VisionInspectionModel.inspectionOptionInstanceId">
+            <summary>
+            巡检项实例ID
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.VisionInspectionModel.RobotId">
+            <summary>
+            机器人Id
+            </summary>
+        </member>
+        <member name="T:RobotContro.Model.VisionInspectionResult">
+            <summary>
+            视觉检测返回值
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.RobotUrlModel.RobotId">
+            <summary>
+            机器人Id
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.RobotUrlModel.VideoUrl">
+            <summary>
+            视频流地址
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.RobotUrlModel.HotVideoUrl">
+            <summary>
+            热成像地址
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.FUserAddModel.Account">
+            <summary>
+            账号/用户名
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.FUserAddModel.Secret">
+            <summary>
+            密码
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.FUserAddModel.FactoryArea">
+            <summary>
+            厂区逗号分隔
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.FUserAddModel.UserName">
+            <summary>
+            姓名
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.FUserAddModel.PhoneName">
+            <summary>
+            手机号
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.FUserAddModel.Description">
+            <summary>
+            备注
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.FUserAddModel.IsLowPri">
+            <summary>
+            是否是低权限用户（0--全部权限；1--浏览权限）
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:RobotContro.Model.TokenResult">
+            <summary>
+            Add By James 2024-10-12
+            后台token
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.TokenResult.token">
+            <summary>
+            token
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.TokenResult.NoticeCode">
+            <summary>
+            结果码
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.TokenResult.noticeMessage">
+            <summary>
+            描述
+            </summary>
+        </member>
+        <member name="T:RobotContro.Model.BaseResult">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.BaseResult.Code">
+            <summary>
+            结果码
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.BaseResult.Message">
+            <summary>
+            描述
+            </summary>
+        </member>
+        <member name="T:RobotContro.Model.EnumModel">
+            <summary>
+            单层结构
+            Add By James 20190916
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.EnumModel.code">
+            <summary>
+            编号
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.EnumModel.description">
+            <summary>
+            描述
+            </summary>
+        </member>
+        <member name="T:RobotContro.Model.EnumSSModel">
+            <summary>
+            单层结构
+            Add By James 20190916
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.EnumSSModel.code">
+            <summary>
+            编号
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.EnumSSModel.description">
+            <summary>
+            描述
+            </summary>
+        </member>
+        <member name="T:RobotContro.Model.EnumResult">
+            <summary>
+            枚举
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.EnumResult.Count">
+            <summary>
+            数量
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.EnumResult.DataList">
+            <summary>
+            数据
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.EnumSSResult.Count">
+            <summary>
+            数量
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.EnumSSResult.DataList">
+            <summary>
+            数据
+            </summary>
+        </member>
+        <member name="T:RobotContro.Model.EnumStringModel">
+            <summary>
+            Add By James 20201030
+            枚举
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.EnumStringModel.Code">
+            <summary>
+            code
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.EnumStringModel.Name">
+            <summary>
+            名称
+            </summary>
+        </member>
+        <member name="T:RobotContro.Model.EnumIntModel">
+            <summary>
+            Add By James 20201030
+            枚举
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.EnumIntModel.Code">
+            <summary>
+            code
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.EnumIntModel.Name">
+            <summary>
+            名称
+            </summary>
+        </member>
+        <member name="T:RobotContro.Model.EnumStringResult">
+            <summary>
+            Add By James 20201130
+            省
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.EnumStringResult.DataList">
+            <summary>
+            数据列表
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.EnumStringResult.Count">
+            <summary>
+            数量
+            </summary>
+        </member>
+        <member name="T:RobotContro.Model.EnumIntResult">
+            <summary>
+            Add By James 20201130
+            省
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.EnumIntResult.DataList">
+            <summary>
+            数据列表
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.EnumIntResult.Count">
+            <summary>
+            数量
+            </summary>
+        </member>
+        <member name="T:RobotContro.Model.DownFileNameModel">
+            <summary>
+            附件下载参数
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.DownFileNameModel.filename">
+            <summary>
+            存储路径
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.DownFileIdModel.dbId">
+            <summary>
+            id
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.DownFileIdModel.fileName">
+            <summary>
+            文件名称
+            </summary>
+        </member>
+        <member name="T:RobotContro.Model.UploadListResult">
+            <summary>
+            上传多个结果
+            Add By James 20201102
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.UploadListResult.DataList">
+            <summary>
+            多个文件
+            </summary>
+        </member>
+        <member name="T:RobotContro.Model.UploadFileModel">
+            <summary>
+            文件上传的类
+            Add By James 20201102
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.UploadFileModel.dbId">
+            <summary>
+            ID
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.UploadFileModel.URL">
+            <summary>
+            地址
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.UploadFileModel.UploadTime">
+            <summary>
+            上传时间
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.UploadFileModel.Name">
+            <summary>
+            名称
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.UploadFileModel.OrigName">
+            <summary>
+            原始名称
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.UploadFileModel.FileType">
+            <summary>
+            文件类型
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.UploadFileModel.Size">
+            <summary>
+            大小
+            </summary>
+        </member>
+        <member name="T:RobotContro.Model.UserAndToken">
+            <summary>
+            token信息
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.UserAndToken.Id">
+            <summary>
+            ID
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.UserAndToken.Token">
+            <summary>
+            Token
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.UserAndToken.Account">
+            <summary>
+            用户名
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.UserAndToken.FactoryId">
+            <summary>
+            厂区Id
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.UserAndToken.RoleId">
+            <summary>
+            角色ID
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.UserAndToken.RoleName">
+            <summary>
+            角色名称（账号类型）
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.UserAndToken.UserName">
+            <summary>
+            姓名
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.UserAndToken.RobotId">
+            <summary>
+            所选机器人ID
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.UserAndToken.RobotCode">
+            <summary>
+            所选机器人Code
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.UserAndToken.VideoUrl">
+            <summary>
+            视频流地址
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.UserAndToken.HotVideoUrl">
+            <summary>
+            热成像地址
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.UserAndToken.RTSPVideoUrl">
+            <summary>
+            RTSP地址
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.UserAndToken.RTSPHotVideoUrl">
+            <summary>
+            RTSP热成像地址
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.UserAndToken.PageId">
+            <summary>
+            SignalR专用的连接ID
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.UserAndToken.IsLowPri">
+            <summary>
+            是否是低权限用户（0--全部权限；1--浏览权限）
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:RobotContro.Model.InterfaceDataRightModel">
+            <summary>
+            接口名称与数据权限
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.InterfaceDataRightModel.InterfaceName">
+            <summary>
+            接口
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.InterfaceDataRightModel.DataRight">
+            <summary>
+            数据权限
+            </summary>
+        </member>
+        <member name="T:RobotContro.Model.FunctionRightModel">
+            <summary>
+            权限
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.FunctionRightModel.module">
+            <summary>
+            模块
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.FunctionRightModel.functionRightId">
+            <summary>
+            ID
+            </summary>
+        </member>
+        <member name="P:RobotContro.Model.FunctionRightModel.name">
+            <summary>
+            名称
+            </summary>
+        </member>
+    </members>
+</doc>

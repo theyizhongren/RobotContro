@@ -1,0 +1,15 @@
+D:\Desktop\新建文件夹 (4)\RobotContro.Data\obj\Debug\netcoreapp3.1\RobotContro.Data.csproj.AssemblyReference.cache
+D:\Desktop\新建文件夹 (4)\RobotContro.Data\obj\Debug\netcoreapp3.1\RobotContro.Data.AssemblyInfoInputs.cache
+D:\Desktop\新建文件夹 (4)\RobotContro.Data\obj\Debug\netcoreapp3.1\RobotContro.Data.AssemblyInfo.cs
+D:\Desktop\新建文件夹 (4)\RobotContro.Data\obj\Debug\netcoreapp3.1\RobotContro.Data.csproj.CoreCompileInputs.cache
+D:\Desktop\新建文件夹 (4)\RobotContro.Data\bin\Debug\netcoreapp3.1\RobotContro.Data.deps.json
+D:\Desktop\新建文件夹 (4)\RobotContro.Data\bin\Debug\netcoreapp3.1\RobotContro.Data.dll
+D:\Desktop\新建文件夹 (4)\RobotContro.Data\bin\Debug\netcoreapp3.1\RobotContro.Data.pdb
+D:\Desktop\新建文件夹 (4)\RobotContro.Data\bin\Debug\netcoreapp3.1\RobotContro.Enum.dll
+D:\Desktop\新建文件夹 (4)\RobotContro.Data\bin\Debug\netcoreapp3.1\RobotContro.Model.dll
+D:\Desktop\新建文件夹 (4)\RobotContro.Data\bin\Debug\netcoreapp3.1\RobotContro.Enum.pdb
+D:\Desktop\新建文件夹 (4)\RobotContro.Data\bin\Debug\netcoreapp3.1\RobotContro.Model.pdb
+D:\Desktop\新建文件夹 (4)\RobotContro.Data\obj\Debug\netcoreapp3.1\RobotContro.Data.csproj.CopyComplete
+D:\Desktop\新建文件夹 (4)\RobotContro.Data\obj\Debug\netcoreapp3.1\RobotContro.Data.dll
+D:\Desktop\新建文件夹 (4)\RobotContro.Data\obj\Debug\netcoreapp3.1\RobotContro.Data.pdb
+D:\Desktop\新建文件夹 (4)\RobotContro.Data\bin\Debug\netcoreapp3.1\RobotContro.Model.xml
